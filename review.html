@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nutrify</title>
+<link rel="stylesheet" href="review.css" />
+</head>
+<body>
+
+<h1>write about your review</h1>
+
+<div class="review-form">
+  <label for="name">Name:</label>
+  <input type="text" id="name" placeholder="Your name" />
+
+  <label for="rating">Rating:</label>
+  <select id="rating">
+    <option value="5">★★★★★ 5</option>
+    <option value="4">★★★★ 4</option>
+    <option value="3">★★★ 3</option>
+    <option value="2">★★ 2</option>
+    <option value="1">★ 1</option>
+  </select>
+
+  <label for="comment">Comment:</label>
+  <textarea id="comment" maxlength="300" placeholder="Write your review here..."></textarea>
+
+  <button id="submitReviewButton">Submit Review</button>
+</div>
+
+<div class="reviews" id="reviews">
+  <h2>Reviews:</h2>
+  <div id="review-list"></div>
+</div>
+
+<script src="review.js"></script>
+</body>
+</html>

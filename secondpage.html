@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nutrify</title>
+  <link rel="stylesheet" href="secondpage.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Nutrify</h1>
+    <div class="columns">
+      <div class="left-column">
+        <h2>Calorie Calculator</h2>
+        <form id="calorieForm">
+          <div class="card">
+            <img src="images/pexels-pixabay-45908.jpg" alt="Avatar" class="avatar"/>
+            <label for="gender">Gender</label>
+            <div class="column-shape">
+           <select id="gender" name="gender" required>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+             </div>
+
+            <label for="age">Age</label>
+            <div class="column-shape"><input type="number" id="age" name="age" min="10" max="120" required></div>
+
+            <label for="height">Height (cm)</label>
+            <div class="column-shape"><input type="number" id="height" name="height" min="50" max="220" required></div>
+
+            <label for="weight">Weight (kg)</label>
+            <div class="column-shape"><input type="number" id="weight" name="weight" min="20" max="200" required></div>
+
+            <label for="activity">Activity Level</label>
+            <div class="column-shape">
+            <select id="activity" name="activity">
+              <option value="1.2">Sedentary</option>
+              <option value="1.375">Light</option>
+              <option value="1.55">Moderate</option>
+              <option value="1.725">Active</option>
+              <option value="1.9">Very Active</option>
+            </select>
+            </div>
+            <button id="calculate-btn" class="firstbutten" type="button" onclick="calculateCalories()">Calculate Calories</button>
+          </div>
+        </form>
+      </div>
+      <div class="right-column">
+        <div class="result">the total Calorie is </div>
+        <div id="result"></div>
+        <a href="thirdpage.html" class="link-btn"><button id="hiddenButton" class="hidden"> dily routin </button></a>
+      </div>
+    </div>
+  </div>
+  <script src="secondpage.js"></script>
+</body>
+</html>

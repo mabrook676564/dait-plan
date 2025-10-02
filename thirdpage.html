@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nutrify</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="thirdpage.css">
+</head>
+<body>
+  <nav>
+    <span class="logo">Nutrify</span>
+    <ul>
+      <a href="home.html"><li>Home</li></a>
+      <a href="review.html"><li>reviwes</li></a>
+      <a href="about.html"><li>about us</li></a>
+    </ul>
+    <a href="contact.html"><button class="contact-btn">Contact Us</button></a>
+  </nav>
+  <main>
+    <section class="meals-section">
+      <h1>Plan your meals</h1>
+
+      <div class="goal-select">
+        <label for="goal">Goal:</label>
+        <div class="column-shape">
+        <select id="goal">
+          <option value="loss">Weight Loss</option>
+          <option value="gain">Weight Gain</option>
+          <option value="neutral">Neutral</option>
+        </select>
+        </div>
+      </div>
+
+      <table class="meal-table" id="meal-table">
+        <thead>
+        <tr>
+          <th></th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+          <th>Sunday</th>
+        </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+      <h2 class="recipes-title">Recommended Recipes</h2>
+      <div class="recipes" id="recipes">
+        <!-- Recipes injected by JavaScript -->
+      </div>
+    </section>
+        
+          
+          <circle class="progress-ring__circle" stroke="#3762a852" stroke-width="10" fill="transparent" r="45" cx="50" cy="50"/>
+        
+  </main>
+<script src="thiedpage.js"></script>
+</body>
+</html>

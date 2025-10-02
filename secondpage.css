@@ -1,0 +1,102 @@
+body {
+  background: #f7f7f7;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  background: #fff;
+  margin: 40px auto;
+  padding: 32px;
+  border-radius: 16px;
+  max-width: 700px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+}
+
+.columns {
+  display: flex;
+  gap: 32px;
+  justify-content: space-between;
+}
+
+.left-column, .right-column {
+  flex: 1;
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 24px;
+  border-radius: 8px;
+  margin-top: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.avatar {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+}
+.column-shape select
+{
+    width: 100%;
+    padding: 16px 9px 6px 9px;
+    border: 1px solid #dbdbdb;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #fafafa;
+    outline: none;
+}
+.column-shape input
+{
+    width: 100%;
+    padding: 16px 9px 6px 9px;
+    border: 1px solid #dbdbdb;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #fafafa;
+    outline: none;
+
+}
+label, select, input, button {
+  display: block;
+  width: 100%;
+  margin-bottom: 11px;
+}
+
+button {
+  margin-left: auto;
+    padding: 10px 50px;
+    border: 3px solid #000000;
+    border-radius: 25px;
+    background: #fff;
+    color: #000000;
+    font-size: 1.04rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+  background: #419739;
+    color: #fff;
+}
+.result
+{
+    font-style: bold;
+    font-size: large;
+}
+.hidden {
+    display: none;
+}
+
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+a{
+  text-decoration: none;
+}
